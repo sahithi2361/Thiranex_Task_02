@@ -1,0 +1,10 @@
+{
+  "n_clusters": 4,
+  "algorithm": "kmeans",
+  "features": [
+    "age",
+    "annual_income",
+    "spending_score",
+    "total_purchases"
+  ]
+}
